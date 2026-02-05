@@ -202,7 +202,7 @@ server {
   # This matches all paths from the request and responds with
   # the redirect mentioned above.
   location / {
-    return 301 https://$host$request_uri;
+    return 301 https://example.com$request_uri;
   }
 }
 

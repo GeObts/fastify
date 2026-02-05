@@ -257,7 +257,7 @@ gcloud functions logs read
 
 #### Example request to `/hello` endpoint
 ```bash
-curl -X POST https://$GOOGLE_REGION-$GOOGLE_PROJECT.cloudfunctions.net/me \
+curl -X POST https://YOUR_REGION-YOUR_PROJECT.cloudfunctions.net/me \
   -H "Content-Type: application/json" \
   -d '{ "name": "Fastify" }'
 {"message":"Hello Fastify!"}
