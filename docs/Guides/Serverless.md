@@ -247,7 +247,7 @@ and run it with `npm run dev`.
 ### Deploy
 ```bash
 gcloud functions deploy fastifyFunction \
---runtime nodejs14 --trigger-http --region $GOOGLE_REGION --allow-unauthenticated
+--runtime nodejs14 --trigger-http --region YOUR_REGION --allow-unauthenticated
 ```
 
 #### Read logs

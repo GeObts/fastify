@@ -266,10 +266,10 @@ server {
     proxy_cache_bypass $http_upgrade;
     proxy_set_header Upgrade $http_upgrade;
     proxy_set_header Connection 'upgrade';
-    proxy_set_header Host $host;
-    proxy_set_header X-Real-IP $remote_addr;
-    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_set_header Host example.com;
+    proxy_set_header X-Real-IP 192.168.1.100;
+    proxy_set_header X-Forwarded-For 192.168.1.100;
+    proxy_set_header X-Forwarded-Proto https;
 
     # This is the directive that proxies requests to the specified server.
     # If you are using an upstream group, then you do not need to specify a port.
